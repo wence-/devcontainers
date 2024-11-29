@@ -1,0 +1,6 @@
+{
+  "name": "Install various useful utilities",
+  "id": "cli",
+  "version": "2.0.2",
+  "description": "A feature to install commandline utilities"
+}
